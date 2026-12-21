@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package zerobus;
+
+import "google/protobuf/descriptor.proto";
+
+option go_package = "github.com/ivry-inc/zerobus-ingest-utilities/gen/go/zerobus;zerobuspb";
+
+// Extension numbers are taken from the in-house range 50000-99999: 58200 and up.
+
+extend google.protobuf.MessageOptions {
+  // Marks the message as a row of a Delta table ingested through Zerobus.
+  bool table = 58200;
+}
+
+extend google.protobuf.FieldOptions {
+  // Overrides the field's default Delta type, e.g. "TIMESTAMP" on an int64 field.
+  string delta_type = 58201;
+}

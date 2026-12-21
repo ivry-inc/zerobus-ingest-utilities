@@ -1,0 +1,32 @@
+[
+  {
+    "name": "order_id",
+    "type": "STRING",
+    "comment": "Unique ID of the order.",
+    "nullable": true
+  },
+  {
+    "name": "placed_at",
+    "type": "TIMESTAMP",
+    "comment": "When the order was placed.",
+    "nullable": true
+  },
+  {
+    "name": "total",
+    "type": "DECIMAL(12,2)",
+    "comment": "Order total in the order's currency.",
+    "nullable": true
+  },
+  {
+    "name": "line_items",
+    "type": "ARRAY<STRUCT<sku: STRING, quantity: INT>>",
+    "comment": "",
+    "nullable": true
+  },
+  {
+    "name": "labels",
+    "type": "MAP<STRING, STRING>",
+    "comment": "",
+    "nullable": true
+  }
+]

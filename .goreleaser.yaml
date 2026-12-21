@@ -1,0 +1,34 @@
+version: 2
+
+builds:
+  - id: protoc-gen-delta-table
+    main: ./cmd/protoc-gen-delta-table
+    binary: protoc-gen-delta-table
+    env: [CGO_ENABLED=0]
+    flags: [-trimpath]
+    ldflags: [-s -w]
+    goos: [linux, darwin]
+    goarch: [amd64, arm64]
+  - id: buf-plugin-zerobus
+    main: ./cmd/buf-plugin-zerobus
+    binary: buf-plugin-zerobus
+    env: [CGO_ENABLED=0]
+    flags: [-trimpath]
+    ldflags: [-s -w]
+    goos: [linux, darwin]
+    goarch: [amd64, arm64]
+
+archives:
+  - formats: [tar.gz]
+    name_template: "{{ .ProjectName }}_{{ .Version }}_{{ .Os }}_{{ .Arch }}"
+
+checksum:
+  name_template: checksums.txt
+
+changelog:
+  use: github-native
+
+release:
+  github:
+    owner: ivry-inc
+    name: zerobus-ingest-utilities

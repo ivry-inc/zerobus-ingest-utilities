@@ -1,0 +1,12 @@
+syntax = "proto2";
+
+package example;
+
+import "zerobus/options.proto";
+
+message Order {
+  option (zerobus.table) = true;
+
+  optional string order_id = 1;
+  optional string orderId = 2;
+}

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+import "zerobus/options.proto";
+
+message Visit {
+  option (zerobus.table) = true;
+
+  // Visit ID.
+  optional string id = 1;
+}

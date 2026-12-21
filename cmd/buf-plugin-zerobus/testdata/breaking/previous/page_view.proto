@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+package example;
+
+import "zerobus/options.proto";
+
+message Address {
+  optional string postal_code = 1;
+}
+
+message PageView {
+  option (zerobus.table) = true;
+
+  optional string url = 1;
+  optional int64 viewed_at = 2 [(zerobus.delta_type) = "TIMESTAMP"];
+  Address address = 3;
+}
+
+message Order {
+  option (zerobus.table) = true;
+
+  optional string amount = 1 [(zerobus.delta_type) = "DECIMAL(10,2)"];
+}

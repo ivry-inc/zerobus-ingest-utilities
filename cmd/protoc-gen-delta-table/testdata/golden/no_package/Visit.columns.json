@@ -1,0 +1,8 @@
+[
+  {
+    "name": "id",
+    "type": "STRING",
+    "comment": "Visit ID.",
+    "nullable": true
+  }
+]

@@ -1,0 +1,4 @@
+[tools]
+"aqua:bufbuild/buf" = "1.76.0"
+"aqua:goreleaser/goreleaser" = "2.20.6"
+"core:go" = "1.27.5"

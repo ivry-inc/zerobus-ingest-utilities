@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package example;
+
+import "imported/address.proto";
+import "zerobus/options.proto";
+
+message Customer {
+  option (zerobus.table) = true;
+  optional example.imported.Address address = 1;
+}

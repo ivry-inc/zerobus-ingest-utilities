@@ -1,0 +1,5 @@
+messages cannot be ingested by Zerobus:
+violation.proto:14:3: ZEROBUS_FIELD_PRESENCE: order_id needs explicit presence (proto3 optional); otherwise zero values arrive as NULL
+violation.proto:15:3: ZEROBUS_NO_ENUM: status is an enum; Zerobus does not support enums, use string or int32
+violation.proto:16:3: ZEROBUS_FIELD_TYPE_SUPPORTED: total has type uint64; Zerobus supports int32, int64, float, double, bool, string and bytes
+violation.proto:17:3: ZEROBUS_DELTA_TYPE_VALID: amount: delta_type "decimal(10,2)" is not allowed on string fields; use one of VARIANT, DECIMAL(p,s)

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package example;
+
+import "zerobus/options.proto";
+
+message Order {
+  option (zerobus.table) = true;
+
+  optional uint64 quantity = 1;
+}

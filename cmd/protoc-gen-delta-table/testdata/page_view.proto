@@ -1,0 +1,58 @@
+syntax = "proto3";
+
+package example.analytics;
+
+import "zerobus/options.proto";
+
+// PageView is one page view recorded by the web frontend.
+message PageView {
+  option (zerobus.table) = true;
+
+  // Unique ID of the view.
+  optional string view_id = 1;
+
+  // When the page was viewed,
+  //   in epoch microseconds.
+  optional int64 viewed_at = 2 [(zerobus.delta_type) = "TIMESTAMP"];
+  optional int64 local_viewed_at = 3 [(zerobus.delta_type) = "TIMESTAMP_NTZ"];
+  optional int32 view_date = 4 [(zerobus.delta_type) = "DATE"];
+  optional int32 http_status = 5 [(zerobus.delta_type) = "SMALLINT"];
+  optional int32 retry_count = 6 [(zerobus.delta_type) = "TINYINT"];
+  optional int32 duration_ms = 7;
+  optional int64 bytes_sent = 8;
+  optional float scroll_ratio = 9;
+  optional double load_seconds = 10;
+  optional bool logged_in = 11;
+  optional bytes payload = 12;
+  optional string revenue = 13 [(zerobus.delta_type) = "DECIMAL(10,2)"];
+  /* Raw event attributes as JSON. */
+  optional string attributes = 14 [(zerobus.delta_type) = "VARIANT"];
+  repeated string tags = 15;
+  repeated int64 click_times = 16 [(zerobus.delta_type) = "TIMESTAMP"];
+  map<string, string> query_params = 17;
+  map<string, Device> devices_by_id = 18;
+  // The device the page was viewed on.
+  Device device = 19;
+  repeated Referrer referrers = 20;
+}
+
+// Device describes the client.
+message Device {
+  // Ignored: only top-level columns carry comments.
+  optional string user_agent = 1;
+  optional Screen screen = 2;
+}
+
+message Screen {
+  optional int32 width = 1;
+  optional int32 height = 2;
+}
+
+message Referrer {
+  optional string url = 1;
+  optional int64 seen_at = 2 [(zerobus.delta_type) = "TIMESTAMP"];
+}
+
+message Unrelated {
+  string not_checked = 1;
+}

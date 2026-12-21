@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package example.shop.v1;
+
+import "zerobus/options.proto";
+
+message Order {
+  option (zerobus.table) = true;
+
+  optional string order_id = 1;
+
+  message Line {
+    option (zerobus.table) = true;
+
+    optional string sku = 1;
+    optional int64 quantity = 2;
+  }
+}

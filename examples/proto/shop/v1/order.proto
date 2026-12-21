@@ -1,0 +1,25 @@
+syntax = "proto3";
+
+package shop.v1;
+
+import "zerobus/options.proto";
+
+// Order is one placed order.
+message Order {
+  option (zerobus.table) = true;
+
+  // Unique ID of the order.
+  optional string order_id = 1;
+  // When the order was placed.
+  optional int64 placed_at = 2 [(zerobus.delta_type) = "TIMESTAMP"];
+  // Order total in the order's currency.
+  optional string total = 3 [(zerobus.delta_type) = "DECIMAL(12,2)"];
+  repeated LineItem line_items = 4;
+  map<string, string> labels = 5;
+}
+
+// LineItem is one product in an order.
+message LineItem {
+  optional string sku = 1;
+  optional int32 quantity = 2;
+}

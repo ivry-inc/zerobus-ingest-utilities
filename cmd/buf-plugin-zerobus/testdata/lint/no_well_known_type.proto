@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package example;
+
+import "zerobus/options.proto";
+import "google/protobuf/timestamp.proto";
+
+message Order {
+  option (zerobus.table) = true;
+
+  google.protobuf.Timestamp created_at = 1;
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "name": "view_id",
+    "type": "STRING",
+    "comment": "Unique ID of the view.",
+    "nullable": true
+  },
+  {
+    "name": "viewed_at",
+    "type": "TIMESTAMP",
+    "comment": "When the page was viewed, in epoch microseconds.",
+    "nullable": true
+  },
+  {
+    "name": "local_viewed_at",
+    "type": "TIMESTAMP_NTZ",
+    "comment": "",
+    "nullable": true
+  },
+  {
+    "name": "view_date",
+    "type": "DATE",
+    "comment": "",
+    "nullable": true
+  },
+  {
+    "name": "http_status",
+    "type": "SMALLINT",
+    "comment": "",
+    "nullable": true
+  },
+  {
+    "name": "retry_count",
+    "type": "TINYINT",
+    "comment": "",
+    "nullable": true
+  },
+  {
+    "name": "duration_ms",
+    "type": "INT",
+    "comment": "",
+    "nullable": true
+  },
+  {
+    "name": "bytes_sent",
+    "type": "BIGINT",
+    "comment": "",
+    "nullable": true
+  },
+  {
+    "name": "scroll_ratio",
+    "type": "FLOAT",
+    "comment": "",
+    "nullable": true
+  },
+  {
+    "name": "load_seconds",
+    "type": "DOUBLE",
+    "comment": "",
+    "nullable": true
+  },
+  {
+    "name": "logged_in",
+    "type": "BOOLEAN",
+    "comment": "",
+    "nullable": true
+  },
+  {
+    "name": "payload",
+    "type": "BINARY",
+    "comment": "",
+    "nullable": true
+  },
+  {
+    "name": "revenue",
+    "type": "DECIMAL(10,2)",
+    "comment": "",
+    "nullable": true
+  },
+  {
+    "name": "attributes",
+    "type": "VARIANT",
+    "comment": "Raw event attributes as JSON.",
+    "nullable": true
+  },
+  {
+    "name": "tags",
+    "type": "ARRAY<STRING>",
+    "comment": "",
+    "nullable": true
+  },
+  {
+    "name": "click_times",
+    "type": "ARRAY<TIMESTAMP>",
+    "comment": "",
+    "nullable": true
+  },
+  {
+    "name": "query_params",
+    "type": "MAP<STRING, STRING>",
+    "comment": "",
+    "nullable": true
+  },
+  {
+    "name": "devices_by_id",
+    "type": "MAP<STRING, STRUCT<user_agent: STRING, screen: STRUCT<width: INT, height: INT>>>",
+    "comment": "",
+    "nullable": true
+  },
+  {
+    "name": "device",
+    "type": "STRUCT<user_agent: STRING, screen: STRUCT<width: INT, height: INT>>",
+    "comment": "The device the page was viewed on.",
+    "nullable": true
+  },
+  {
+    "name": "referrers",
+    "type": "ARRAY<STRUCT<url: STRING, seen_at: TIMESTAMP>>",
+    "comment": "",
+    "nullable": true
+  }
+]

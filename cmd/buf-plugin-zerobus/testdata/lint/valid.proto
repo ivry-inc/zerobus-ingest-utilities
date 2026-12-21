@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+package example;
+
+import "zerobus/options.proto";
+import "google/protobuf/timestamp.proto";
+
+message Address {
+  optional string city = 1;
+  optional string postal_code = 2;
+}
+
+message PageView {
+  option (zerobus.table) = true;
+
+  optional string url = 1;
+  optional int64 viewed_at = 2 [(zerobus.delta_type) = "TIMESTAMP"];
+  optional int32 visit_date = 3 [(zerobus.delta_type) = "DATE"];
+  optional string amount = 4 [(zerobus.delta_type) = "DECIMAL(10,2)"];
+  repeated string tags = 5;
+  map<string, int64> counters = 6;
+  Address address = 7;
+  repeated Address previous_addresses = 8;
+  optional bool is_bot = 9;
+  optional bytes payload = 10;
+}
+
+message NotATable {
+  uint32 count = 1;
+  google.protobuf.Timestamp at = 2;
+}

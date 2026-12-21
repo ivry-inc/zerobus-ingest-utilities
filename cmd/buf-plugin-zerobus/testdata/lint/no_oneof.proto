@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package example;
+
+import "zerobus/options.proto";
+
+message Order {
+  option (zerobus.table) = true;
+
+  oneof payment {
+    string card = 1;
+  }
+}

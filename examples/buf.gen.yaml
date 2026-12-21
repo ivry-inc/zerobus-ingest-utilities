@@ -1,0 +1,8 @@
+version: v2
+plugins:
+  - local: ["go", "run", "github.com/ivry-inc/zerobus-ingest-utilities/cmd/protoc-gen-delta-table"]
+    out: gen
+inputs:
+  - directory: proto
+    paths:
+      - proto/shop

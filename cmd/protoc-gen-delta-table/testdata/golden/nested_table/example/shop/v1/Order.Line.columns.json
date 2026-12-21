@@ -1,0 +1,14 @@
+[
+  {
+    "name": "sku",
+    "type": "STRING",
+    "comment": "",
+    "nullable": true
+  },
+  {
+    "name": "quantity",
+    "type": "BIGINT",
+    "comment": "",
+    "nullable": true
+  }
+]

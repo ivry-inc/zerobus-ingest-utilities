@@ -1,0 +1,415 @@
+syntax = "proto3";
+
+package example;
+
+import "zerobus/options.proto";
+
+message Order {
+  option (zerobus.table) = true;
+
+  L1 next = 1;
+}
+
+message L1 {
+  L2 next = 1;
+}
+
+message L2 {
+  L3 next = 1;
+}
+
+message L3 {
+  L4 next = 1;
+}
+
+message L4 {
+  L5 next = 1;
+}
+
+message L5 {
+  L6 next = 1;
+}
+
+message L6 {
+  L7 next = 1;
+}
+
+message L7 {
+  L8 next = 1;
+}
+
+message L8 {
+  L9 next = 1;
+}
+
+message L9 {
+  L10 next = 1;
+}
+
+message L10 {
+  L11 next = 1;
+}
+
+message L11 {
+  L12 next = 1;
+}
+
+message L12 {
+  L13 next = 1;
+}
+
+message L13 {
+  L14 next = 1;
+}
+
+message L14 {
+  L15 next = 1;
+}
+
+message L15 {
+  L16 next = 1;
+}
+
+message L16 {
+  L17 next = 1;
+}
+
+message L17 {
+  L18 next = 1;
+}
+
+message L18 {
+  L19 next = 1;
+}
+
+message L19 {
+  L20 next = 1;
+}
+
+message L20 {
+  L21 next = 1;
+}
+
+message L21 {
+  L22 next = 1;
+}
+
+message L22 {
+  L23 next = 1;
+}
+
+message L23 {
+  L24 next = 1;
+}
+
+message L24 {
+  L25 next = 1;
+}
+
+message L25 {
+  L26 next = 1;
+}
+
+message L26 {
+  L27 next = 1;
+}
+
+message L27 {
+  L28 next = 1;
+}
+
+message L28 {
+  L29 next = 1;
+}
+
+message L29 {
+  L30 next = 1;
+}
+
+message L30 {
+  L31 next = 1;
+}
+
+message L31 {
+  L32 next = 1;
+}
+
+message L32 {
+  L33 next = 1;
+}
+
+message L33 {
+  L34 next = 1;
+}
+
+message L34 {
+  L35 next = 1;
+}
+
+message L35 {
+  L36 next = 1;
+}
+
+message L36 {
+  L37 next = 1;
+}
+
+message L37 {
+  L38 next = 1;
+}
+
+message L38 {
+  L39 next = 1;
+}
+
+message L39 {
+  L40 next = 1;
+}
+
+message L40 {
+  L41 next = 1;
+}
+
+message L41 {
+  L42 next = 1;
+}
+
+message L42 {
+  L43 next = 1;
+}
+
+message L43 {
+  L44 next = 1;
+}
+
+message L44 {
+  L45 next = 1;
+}
+
+message L45 {
+  L46 next = 1;
+}
+
+message L46 {
+  L47 next = 1;
+}
+
+message L47 {
+  L48 next = 1;
+}
+
+message L48 {
+  L49 next = 1;
+}
+
+message L49 {
+  L50 next = 1;
+}
+
+message L50 {
+  L51 next = 1;
+}
+
+message L51 {
+  L52 next = 1;
+}
+
+message L52 {
+  L53 next = 1;
+}
+
+message L53 {
+  L54 next = 1;
+}
+
+message L54 {
+  L55 next = 1;
+}
+
+message L55 {
+  L56 next = 1;
+}
+
+message L56 {
+  L57 next = 1;
+}
+
+message L57 {
+  L58 next = 1;
+}
+
+message L58 {
+  L59 next = 1;
+}
+
+message L59 {
+  L60 next = 1;
+}
+
+message L60 {
+  L61 next = 1;
+}
+
+message L61 {
+  L62 next = 1;
+}
+
+message L62 {
+  L63 next = 1;
+}
+
+message L63 {
+  L64 next = 1;
+}
+
+message L64 {
+  L65 next = 1;
+}
+
+message L65 {
+  L66 next = 1;
+}
+
+message L66 {
+  L67 next = 1;
+}
+
+message L67 {
+  L68 next = 1;
+}
+
+message L68 {
+  L69 next = 1;
+}
+
+message L69 {
+  L70 next = 1;
+}
+
+message L70 {
+  L71 next = 1;
+}
+
+message L71 {
+  L72 next = 1;
+}
+
+message L72 {
+  L73 next = 1;
+}
+
+message L73 {
+  L74 next = 1;
+}
+
+message L74 {
+  L75 next = 1;
+}
+
+message L75 {
+  L76 next = 1;
+}
+
+message L76 {
+  L77 next = 1;
+}
+
+message L77 {
+  L78 next = 1;
+}
+
+message L78 {
+  L79 next = 1;
+}
+
+message L79 {
+  L80 next = 1;
+}
+
+message L80 {
+  L81 next = 1;
+}
+
+message L81 {
+  L82 next = 1;
+}
+
+message L82 {
+  L83 next = 1;
+}
+
+message L83 {
+  L84 next = 1;
+}
+
+message L84 {
+  L85 next = 1;
+}
+
+message L85 {
+  L86 next = 1;
+}
+
+message L86 {
+  L87 next = 1;
+}
+
+message L87 {
+  L88 next = 1;
+}
+
+message L88 {
+  L89 next = 1;
+}
+
+message L89 {
+  L90 next = 1;
+}
+
+message L90 {
+  L91 next = 1;
+}
+
+message L91 {
+  L92 next = 1;
+}
+
+message L92 {
+  L93 next = 1;
+}
+
+message L93 {
+  L94 next = 1;
+}
+
+message L94 {
+  L95 next = 1;
+}
+
+message L95 {
+  L96 next = 1;
+}
+
+message L96 {
+  L97 next = 1;
+}
+
+message L97 {
+  L98 next = 1;
+}
+
+message L98 {
+  L99 next = 1;
+}
+
+message L99 {
+  L100 next = 1;
+}
+
+message L100 {
+  L101 next = 1;
+}
+
+message L101 {
+  optional int32 value = 1;
+}

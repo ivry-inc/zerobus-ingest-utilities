@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package example;
+
+import "zerobus/options.proto";
+
+enum Status {
+  STATUS_UNSPECIFIED = 0;
+}
+
+message Order {
+  option (zerobus.table) = true;
+
+  Status status = 1;
+}

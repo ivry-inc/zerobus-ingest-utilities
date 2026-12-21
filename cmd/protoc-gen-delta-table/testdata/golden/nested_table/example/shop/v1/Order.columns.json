@@ -1,0 +1,8 @@
+[
+  {
+    "name": "order_id",
+    "type": "STRING",
+    "comment": "",
+    "nullable": true
+  }
+]

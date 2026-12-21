@@ -1,0 +1,55 @@
+syntax = "proto3";
+
+package example;
+
+import "zerobus/options.proto";
+
+message Leaf {
+  optional int32 f1 = 1;
+  optional int32 f2 = 2;
+  optional int32 f3 = 3;
+  optional int32 f4 = 4;
+  optional int32 f5 = 5;
+  optional int32 f6 = 6;
+  optional int32 f7 = 7;
+  optional int32 f8 = 8;
+  optional int32 f9 = 9;
+  optional int32 f10 = 10;
+}
+
+message Branch {
+  Leaf l1 = 1;
+  Leaf l2 = 2;
+  Leaf l3 = 3;
+  Leaf l4 = 4;
+  Leaf l5 = 5;
+  Leaf l6 = 6;
+  Leaf l7 = 7;
+  Leaf l8 = 8;
+  Leaf l9 = 9;
+  Leaf l10 = 10;
+}
+
+message Order {
+  option (zerobus.table) = true;
+
+  Branch b1 = 1;
+  Branch b2 = 2;
+  Branch b3 = 3;
+  Branch b4 = 4;
+  Branch b5 = 5;
+  Branch b6 = 6;
+  Branch b7 = 7;
+  Branch b8 = 8;
+  Branch b9 = 9;
+  Branch b10 = 10;
+  Branch b11 = 11;
+  Branch b12 = 12;
+  Branch b13 = 13;
+  Branch b14 = 14;
+  Branch b15 = 15;
+  Branch b16 = 16;
+  Branch b17 = 17;
+  Branch b18 = 18;
+  Branch b19 = 19;
+}
