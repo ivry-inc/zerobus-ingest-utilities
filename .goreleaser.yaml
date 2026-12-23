@@ -29,6 +29,7 @@ changelog:
   use: github-native
 
 release:
+  draft: true
   github:
     owner: ivry-inc
     name: zerobus-ingest-utilities

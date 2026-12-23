@@ -218,6 +218,9 @@ With [mise](https://mise.jdx.dev/):
 "github:ivry-inc/zerobus-ingest-utilities" = "latest"
 ```
 
+Each release archive has a build provenance attestation; check one with
+`gh attestation verify <archive> -R ivry-inc/zerobus-ingest-utilities`.
+
 With Go:
 
 ```sh
